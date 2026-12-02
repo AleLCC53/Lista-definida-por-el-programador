@@ -1,7 +1,7 @@
-class Nodo:
+class nodo:
     #----Atributos----
     __Dato:object
-    __sig:Nodo
+    __sig:nodo
     #----Metodos----
     def __init__(self,Dato):
         self.__Dato=Dato
